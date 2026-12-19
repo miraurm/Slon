@@ -10,6 +10,7 @@ public class SlonCli {
         System.out.println(slon.greeting());
 
 
+
         System.out.println("Купи слона!");
 
         while (true) {

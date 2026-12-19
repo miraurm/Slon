@@ -10,7 +10,7 @@ public class Slon {
 
     public String greeting() {
         return String.format(
-                "Привет!%nЯ хочу купить слона.%nДля справки используй %s%n",
+                "Привет!%nЯ хочу продать тебе слона.%nДля справки используй %s%n",
                 CMD_HELP
         );
     }
